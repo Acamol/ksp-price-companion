@@ -1,0 +1,5 @@
+Initial release:
+- View PriceDrop price history over KSP products.
+- Optionally detect products and show a floating button.
+- Open supported KSP links by sharing, copying, or pasting.
+- Receive optional notifications when a new version is available.
